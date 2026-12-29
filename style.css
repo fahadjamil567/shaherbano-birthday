@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:Nunito,sans-serif;background:#3b1f5c;color:#fff;text-align:center;padding:24px 16px 56px;line-height:1.6;background-image:radial-gradient(#ffffff22 2px,transparent 3px);background-size:38px 38px}
+main{max-width:720px;margin:auto}
+h1{font:400 clamp(2.6rem,11vw,5rem)/1.15 Pacifico,cursive;color:#ffd166;margin:16px 0}
+p{font-size:1.15rem;margin:12px auto;max-width:34em}
+.polaroid{background:#fff;padding:10px 10px 36px;width:min(100%,360px);margin:24px auto;transform:rotate(-3deg);box-shadow:0 14px 30px #0006}
+img{display:block;width:100%;height:auto}
+.gallery{columns:2 220px;gap:14px;margin:24px 0}.gallery img{margin-bottom:14px;border:6px solid #fff;break-inside:avoid}
+a,button{display:inline-block;margin:8px;padding:12px 22px;border:0;border-radius:99px;background:#ff6f91;color:#2a1040;font:800 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer}
+.note{background:#fff;color:#3b1f5c;border-radius:18px;padding:28px 20px;margin:24px 0}
+.big{font-size:5rem;line-height:1.2}
+.c{position:fixed;top:-20px;width:9px;height:14px;pointer-events:none;animation:f 3s linear forwards}
+@keyframes f{to{transform:translateY(110vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.c{display:none}}

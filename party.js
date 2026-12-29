@@ -1,0 +1,2 @@
+function party(){for(let i=0;i<90;i++){let d=document.createElement('i');d.className='c';d.style.left=Math.random()*100+'vw';d.style.background=['#ffd166','#ff6f91','#6ee7b7','#fff'][i%4];d.style.animationDelay=Math.random()+'s';document.body.append(d);setTimeout(()=>d.remove(),4200)}}
+party()
